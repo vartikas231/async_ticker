@@ -4,7 +4,7 @@ from fetcher   import fetch_snapshots
 from technical import analyze_technicals
 from news      import fetch_all_news
 
-TICKERS = ["AAPL", "NVDA", "TCS.NS", "RELIANCE.NS"]
+TICKERS = ["AMBER.NS", "RELIANCE.NS"]
 
 # ── Live Prices ────────────────────────────────────────────────────
 print("\n📊 LIVE PRICES")
